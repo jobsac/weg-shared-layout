@@ -86,7 +86,7 @@
     "@types/node": "~22.13.5",
     "@vitest/browser-playwright": "~4.0.0",
     "axe-core": "~4.11.4",
-    "playwright": "~1.52.0",
+    "playwright": "~1.55.1",
     "postcss-custom-media": "~12.0.1",
     "vitest": "~4.0.0"
   },
