@@ -40,15 +40,7 @@ So the Stencil output and generated `loader/` are always fresh in the tarball.
    - `src/assets/weg21-bootstrap.json`, `src/assets/weg21-menus.json` (via package `exports`)
    - `dist/types/types/layout-data.d.ts` (via `exports["./layout-data"]`)
 
-3. Smoke-test the Angular 16 demo (optional but recommended):
-
-   ```bash
-   pnpm run demo:angular16:build
-   ```
-
-   See [demo/angular16/README.md](../demo/angular16/README.md).
-
-4. Publish (runs `prepack` → build again):
+3. Publish (runs `prepack` → build again):
 
    ```bash
    npm publish

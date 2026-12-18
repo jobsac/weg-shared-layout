@@ -162,5 +162,5 @@ document.getElementById('footer').layout = layout;
 - **[Documentation index](./README.md)**
 - **[React SPA](./react.md)**
 - **[Next.js App Router](./nextjs.md)**
-- **[Angular](./angular.md)** · **[Angular 16 demo](../demo/angular16/README.md)**
+- **[Angular](./angular.md)**
 - **[Package readme](../readme.md)**

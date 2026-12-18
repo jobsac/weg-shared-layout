@@ -130,7 +130,6 @@ See **[docs/README.md](./docs/README.md)** for the full index.
 | Guide | Doc |
 | --- | --- |
 | Angular 16 | [docs/angular.md](./docs/angular.md) |
-| Angular 16 demo | [demo/angular16/README.md](./demo/angular16/README.md) |
 | React SPA | [docs/react.md](./docs/react.md) |
 | Next.js App Router | [docs/nextjs.md](./docs/nextjs.md) |
 | Plain HTML / vanilla JS | [docs/vanilla.md](./docs/vanilla.md) |

@@ -2,8 +2,6 @@
 
 Step-by-step guide for **Angular 16** (standalone or NgModule). Uses plain component properties, not signals.
 
-Runnable reference: **[demo/angular16](../demo/angular16/README.md)** (`pnpm run demo:angular16` from repo root).
-
 For newer Angular with signals, see [weg-angular-demo](https://github.com/jobsac/weg-angular-demo) — same layout ideas, different syntax.
 
 ---
@@ -229,7 +227,7 @@ export class LayoutService {
 }
 ```
 
-Wire `layout` in the shell template from `layoutService.layout` (see [demo/angular16](../demo/angular16/README.md)).
+Wire `layout` in the shell template from `layoutService.layout`.
 
 **`src/app/app.component.ts`** (HTTP variant):
 
@@ -438,6 +436,5 @@ import type { MenusProps, Weg21BootstrapProps } from 'weg-shared-layout/menus-da
 ## See also
 
 - [Documentation index](./README.md)
-- [In-repo Angular 16 demo](../demo/angular16/README.md)
 - [Package readme](../readme.md)
 - [React SPA](./react.md) · [Next.js](./nextjs.md) · [Vanilla JS](./vanilla.md)

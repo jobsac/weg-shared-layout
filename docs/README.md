@@ -14,7 +14,6 @@ Layout data comes from the **WEG CMS WEG21 API** (`GET /api/v1/weg21` + `/menus`
 | --- | --- |
 | **[../readme.md](../readme.md)** | Package overview, install, WEG21 API |
 | **[angular.md](./angular.md)** | **Angular 16** — step-by-step integration |
-| **[../demo/angular16/README.md](../demo/angular16/README.md)** | Runnable Angular 16 demo (`pnpm run demo:angular16`) |
 | **[react.md](./react.md)** | React 19+ SPA (Vite, CRA, etc.) |
 | **[nextjs.md](./nextjs.md)** | Next.js 13+ App Router |
 | **[vanilla.md](./vanilla.md)** | Plain HTML / vanilla JS + bundler |
@@ -52,6 +51,3 @@ From repo root:
 | Script | Action |
 | --- | --- |
 | `pnpm run build` | Stencil build → `dist/`, `loader/`, `hydrate/` |
-| `pnpm run demo:angular16` | Start the Angular 16 demo from `demo/angular16` |
-| `pnpm run demo:angular16:build` | Production-build the Angular 16 demo |
-| `pnpm run demo:angular16:install` | Install demo dependencies in `demo/angular16` |

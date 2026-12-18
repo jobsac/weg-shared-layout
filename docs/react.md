@@ -281,6 +281,6 @@ declare module 'react' {
 
 - **[Documentation index](./README.md)**
 - **[Next.js App Router](./nextjs.md)**
-- **[Angular](./angular.md)** · **[Angular 16 demo](../demo/angular16/README.md)**
+- **[Angular](./angular.md)**
 - **[Plain HTML / vanilla JS](./vanilla.md)**
 - **[Package readme](../readme.md)**

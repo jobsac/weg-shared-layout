@@ -73,10 +73,7 @@
     "start": "stencil build --dev --watch --serve --no-open",
     "test": "stencil-test --prod",
     "test:watch": "stencil-test --prod --watch",
-    "generate": "stencil generate",
-    "demo:angular16:install": "pnpm --dir demo/angular16 install",
-    "demo:angular16:build": "pnpm --dir demo/angular16 run build",
-    "demo:angular16": "pnpm --dir demo/angular16 run start"
+    "generate": "stencil generate"
   },
   "devDependencies": {
     "@csstools/postcss-global-data": "~4.0.0",
